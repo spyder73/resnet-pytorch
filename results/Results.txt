@@ -1,0 +1,14 @@
+ResNet32:
+--- Final Test Evaluation ---
+Test Loss: 1.2762 | Test Acc: 67.90%
+Best Val Acc: 68.64%
+
+ResNet34:
+--- Final Test Evaluation ---
+Test Loss: 1.8121 | Test Acc: 63.44%
+Best Val Acc: 63.60%
+
+ResNet56:
+--- Final Test Evaluation ---
+Test Loss: 1.3551 | Test Acc: 67.20%
+Best Val Acc: 67.36%
